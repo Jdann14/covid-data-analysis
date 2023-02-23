@@ -1,3 +1,4 @@
 2023-02-21T09:52:06 fix country name normalization
 2023-02-21T16:24:01 add growth rate plot
 2023-02-22T09:31:03 add growth rate plot
+2023-02-22T20:34:42 fix memory usage in large datasets
