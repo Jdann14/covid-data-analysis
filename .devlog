@@ -14,3 +14,4 @@
 2023-03-06T22:45:48 add growth rate plot
 2023-03-07T09:40:12 fix duplicate country entries
 2023-03-07T10:54:25 add data caching
+2023-03-09T15:20:47 fix country name normalization
