@@ -24,3 +24,4 @@
 2023-03-14T09:03:51 add data caching
 2023-03-15T22:57:04 fix country name normalization
 2023-03-15T12:53:51 update README with examples
+2023-03-17T19:47:54 improve heatmap color scale
