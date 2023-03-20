@@ -26,3 +26,4 @@
 2023-03-15T12:53:51 update README with examples
 2023-03-17T19:47:54 improve heatmap color scale
 2023-03-20T20:00:28 fix duplicate country entries
+2023-03-20T15:23:09 fix rolling average window
