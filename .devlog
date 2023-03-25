@@ -29,3 +29,4 @@
 2023-03-20T15:23:09 fix rolling average window
 2023-03-21T12:57:10 fix duplicate country entries
 2023-03-23T13:24:06 add per-capita normalization
+2023-03-24T21:24:59 improve heatmap color scale
