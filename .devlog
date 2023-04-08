@@ -43,3 +43,4 @@
 2023-04-03T13:14:16 fix memory usage in large datasets
 2023-04-04T15:13:55 clean up analysis output formatting
 2023-04-06T17:04:52 update README with examples
+2023-04-07T19:08:12 add command line arguments
